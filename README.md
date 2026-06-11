@@ -1,36 +1,152 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 CraftUI – Visual React Builder
 
-## Getting Started
+A modern **drag-and-drop React UI Builder** built with **Next.js, TypeScript, Tailwind CSS, and Framer Motion**. CraftUI allows developers to visually create responsive layouts, customize components, preview changes instantly, and export clean React + Tailwind code.
 
-First, run the development server:
+---
+
+## ✨ Features
+
+* 🎨 Visual Drag & Drop Builder
+* ⚡ Live Component Preview
+* 📱 Fully Responsive Design
+* 🧩 Reusable UI Components
+* 🎯 Property Inspector Panel
+* 📋 One Click React Code Export
+* 💾 Local Storage Auto Save
+* 📦 Ready Made Landing Page Template
+* 🌙 Modern Dark UI
+* ✨ Smooth Animations & Interactive Experience
+
+---
+
+## 🛠️ Tech Stack
+
+* **Next.js 15**
+* **React**
+* **TypeScript**
+* **Tailwind CSS**
+* **Framer Motion**
+* **Lucide React**
+
+---
+
+## 📂 Project Structure
+
+```
+app/
+components/
+│
+├── builder/
+│   ├── Sidebar
+│   ├── Canvas
+│   ├── Toolbar
+│   ├── PropertiesPanel
+│   ├── templates
+│   └── data
+│
+├── landing/
+│   ├── Hero
+│   ├── Features
+│   ├── BuilderShowcase
+│   ├── CTA
+│   └── Footer
+│
+lib/
+public/
+```
+
+---
+
+## 🚀 Getting Started
+
+### Clone Repository
+
+```bash
+git clone https://github.com/your-username/craftui.git
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Start Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🎯 Core Functionality
 
-To learn more about Next.js, take a look at the following resources:
+### Landing Page
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* Modern Hero Section
+* Interactive Builder Preview
+* Responsive Navigation
+* Feature Showcase
+* Call To Action
+* Clean Footer
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Builder
 
-## Deploy on Vercel
+* Add Components
+* Select & Edit
+* Duplicate Components
+* Delete Components
+* Move Up & Down
+* Preview Mode
+* Load Template
+* Export React Code
+* Auto Save Layout
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📸 Highlights
+
+* Responsive on Mobile, Tablet & Desktop
+* Dark Modern Interface
+* Glassmorphism Effects
+* Animated UI Elements
+* Clean Component Architecture
+* Easy to Extend
+
+---
+
+## 💡 Future Improvements
+
+* Authentication
+* Multiple Templates
+* Drag & Drop Sorting
+* AI Layout Generation
+* Theme Customization
+* Code Sandbox Preview
+* Import Existing Components
+
+---
+
+## 👩‍💻 Author
+
+**Hamna Mazher**
+
+Passionate Frontend Developer focused on building modern, responsive and interactive web applications using React, Next.js and TypeScript.
+
+---
+
+## ⭐ Why CraftUI?
+
+CraftUI simplifies UI development by combining a visual builder with production-ready React + Tailwind code generation, making it easier for developers to prototype and build beautiful interfaces faster.
+
+---
+
+## 📄 License
+
+This project is created for learning and portfolio purposes and is open for customization and further development.
