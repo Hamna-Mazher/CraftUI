@@ -1,3 +1,4 @@
+import { CanvasItem } from "./types";
 interface Props {
   selectedItem: CanvasItem | undefined;
   onPaddingChange: (value: number) => void;
